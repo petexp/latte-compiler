@@ -1,5 +1,4 @@
 module AbsEspresso where
-import Control.Concurrent.STM (TArray)
 
 type FunName = String
 type Label = String

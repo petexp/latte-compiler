@@ -13,7 +13,7 @@ import Control.Monad.Trans.Except
 import Control.Monad.Reader
 import qualified Data.Set as Set
 import Data.Maybe (isNothing)
-import Control.Concurrent.STM (check)
+import Control.Monad
 
 type VarEnv = Map.Map Ident Type
 data Env = Env

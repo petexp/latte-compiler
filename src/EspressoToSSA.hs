@@ -13,9 +13,7 @@ import qualified Data.Set as Set
 import Data.List (maximumBy)
 import Data.Ord (comparing)
 import Control.Monad.State
-import Data.IntMap (update, fold)
 import qualified Data.Bifunctor
-import Debug.Trace
 
 data Node = Node {
     label :: Label,

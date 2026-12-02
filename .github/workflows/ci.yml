@@ -8,12 +8,17 @@ jobs:
   build-and-test:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Install toolchain (GHC, BNFC, Alex, Happy, Clang, LLVM)
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends ghc bnfc alex happy clang llvm
+
+      - name: Show tool versions
+        run: |
+          which ghc && ghc --version
+          bnfc --version && clang --version | head -1
 
       - name: Build compiler and runtime
         run: make
