@@ -90,8 +90,8 @@ on some path, and `void` variables. See `examples/bad/`.
 
 ## Building
 
-Tested on Ubuntu 24.04, natively and under WSL2, with GHC 9.4.7, BNFC 2.9.5, Alex 3.3,
-Happy 1.20 and Clang/LLVM 18:
+Tested on Ubuntu 24.04, natively and under WSL2, with GHC 9.4.7 and 9.14.1, BNFC 2.9.5,
+Alex 3.3, Happy 1.20 and Clang/LLVM 18:
 
 ```bash
 sudo apt-get install ghc bnfc alex happy clang llvm make python3
