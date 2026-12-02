@@ -1,0 +1,15 @@
+int main() {
+    string a;
+    if("TAK" == "TAK"){
+        a = "TAK";
+        if(a == "TAK"){
+            a = "TAK!";
+        } else {
+            a = "NIE!";
+        }
+    } else {
+        a = "NIE";
+    }
+    printString(a);
+    return 0;
+}

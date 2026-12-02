@@ -1,0 +1,23 @@
+
+int fain(int x, int[] arr){
+
+    int max = arr[0];
+    arr[0] = arr[x - 1];
+
+    int a = 4 + x;
+
+
+    while(a > 4){
+        int b = a + 1;
+        int c = b - 2;
+        a = c + 5;
+        int d = b - 2;
+        a = d + 5;
+    }
+
+    return x + 4;
+}
+
+int main(){
+    return 0;
+}

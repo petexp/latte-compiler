@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install toolchain (GHC, BNFC, Alex, Happy, Clang, LLVM)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ghc bnfc alex happy clang llvm
+
+      - name: Build compiler and runtime
+        run: make
+
+      - name: Run end-to-end tests
+        run: python3 test.py
